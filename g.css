@@ -823,7 +823,21 @@ html.lang-en .g-fac b { white-space: normal; overflow-wrap: normal; word-break: 
   .roadmap-m { width: 100%; } .roadmap-m .road-row { grid-template-columns: 1fr; gap: 8px; }
   .roadmap-m .sil-row { display: none; }
 }
-@media (max-width: 759px) and (pointer: coarse) { body.in-claude .lobby { padding-top: 74px; } }   
+@media (max-width: 759px) and (pointer: coarse) { body.in-claude .lobby { padding-top: 74px; } }
+@media (max-width: 599px) and (max-height: 560px) {
+  .lobby { padding: 8px 12px 10px; gap: 8px; }
+  .l-ribbon, .lobby .eyebrow, .lobby h2, .l-feat q { display: none; }
+  .l-copy { gap: 6px; }
+  .lobby h1 { font-size: clamp(28px, 9vw, 40px); }
+  .l-feat b { font-size: 18px; }
+  .l-main { padding: 9px 14px; }
+  .l-tiles { gap: 6px; }
+  .tile { padding: 6px 4px 5px; gap: 2px; }
+}
+@media (max-width: 599px) and (max-height: 440px) {
+  .l-feat { display: none; }
+  .tile small { display: none; }
+}   
 @media (max-width: 759px) and (max-height: 700px) and (min-height: 501px) { .l-feat q { display: none; } .lobby h2 { display: none; } }
 @media (pointer: coarse) {
   .tile { background: linear-gradient(#2a1f30f2, #140d19f2); }
